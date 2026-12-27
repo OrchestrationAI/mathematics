@@ -12,6 +12,11 @@ This catalogue connects the papers to their proof sources. A problem number iden
 | [Erdős 69](https://github.com/OrchestrationAI/erdos-69) | Signed prime-indexed series and exact cancellation in a determinant |
 | [Erdős 250](https://github.com/OrchestrationAI/erdos-250) | Irrationality of a divisor series by partial fractions |
 | [Erdős 257](https://github.com/OrchestrationAI/erdos-257) | Lambert subseries under growing prime-factor bounds |
+| [Erdős 216](https://github.com/OrchestrationAI/erdos-216) | [Horton sets without empty convex polygons of seven or more vertices](https://doi.org/10.5281/zenodo.25656756) |
+| [Erdős 339](https://github.com/OrchestrationAI/erdos-339) | [Restricted sums of additive bases and the optimal exponential rate](https://doi.org/10.5281/zenodo.25666052) |
+| [Erdős 607](https://github.com/OrchestrationAI/erdos-607) | [A strict upper bound for planar line-size sets](https://doi.org/10.5281/zenodo.25678747) |
+| [Erdős 880](https://github.com/OrchestrationAI/erdos-880) | [Bounded gaps and eventual coverage for restricted sums](https://doi.org/10.5281/zenodo.25678749) |
+| [Erdős 998](https://github.com/OrchestrationAI/erdos-998) | [Bounded remainder intervals and small returns of irrational rotations](https://doi.org/10.5281/zenodo.25678748) |
 
 ## Formal contributions
 
